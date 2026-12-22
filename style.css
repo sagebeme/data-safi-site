@@ -2,6 +2,7 @@
  * hero: desk, head left, letter right · nav: edge-aligned · footer: closing note · imagery: the letter built in CSS · signature: take the person out of the letter
  * axes: light/handwritten/chromatic-purple · posture: expressive · modes: light+dark · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V4 · weakest: R, handwriting is hard to read small; kept it to headings and pen details, never lesson text */
+@import url("./fonts.css");
 @import url("./tokens.css");
 @import url("./base.css");
 
