@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="t d" font-family="Verdana, Arial, sans-serif">
+<title id="t">Who is who</title><desc id="d">The patient is the data subject, the clinic is the controller, the system supplier is the processor, and the ODPC is the regulator.</desc>
+<rect width="900" height="430" fill="#f8f5fc"/>
+<text x="450" y="38" font-size="22" fill="#2b1745" text-anchor="middle" font-weight="bold">Who is who</text>
+<rect x="40" y="120" width="220" height="120" rx="10" fill="#f8e0f0" stroke="#8a2872" stroke-width="2"/>
+<text x="150" y="156.25" font-size="15" fill="#8a2872" text-anchor="middle" font-weight="bold">Data subject</text>
+<text x="150" y="178.75" font-size="12.5" fill="#2b1745" text-anchor="middle">The person the</text>
+<text x="150" y="196.25" font-size="12.5" fill="#2b1745" text-anchor="middle">information is about</text>
+<text x="150" y="213.75" font-size="12.5" fill="#2b1745" text-anchor="middle">Example: a patient</text>
+<rect x="340" y="120" width="220" height="120" rx="10" fill="#e6daf7" stroke="#5b2ba3" stroke-width="2"/>
+<text x="450" y="165" font-size="15" fill="#5b2ba3" text-anchor="middle" font-weight="bold">Data controller</text>
+<text x="450" y="187.5" font-size="12.5" fill="#2b1745" text-anchor="middle">Decides why and how</text>
+<text x="450" y="205" font-size="12.5" fill="#2b1745" text-anchor="middle">Example: the clinic</text>
+<rect x="640" y="120" width="220" height="120" rx="10" fill="#ffe3cb" stroke="#a34700" stroke-width="2"/>
+<text x="750" y="156.25" font-size="15" fill="#a34700" text-anchor="middle" font-weight="bold">Data processor</text>
+<text x="750" y="178.75" font-size="12.5" fill="#2b1745" text-anchor="middle">Works on the clinic&#x27;s orders</text>
+<text x="750" y="196.25" font-size="12.5" fill="#2b1745" text-anchor="middle">Example: the company that</text>
+<text x="750" y="213.75" font-size="12.5" fill="#2b1745" text-anchor="middle">runs its records system</text>
+<line x1="264" y1="180" x2="325.0" y2="180.0" stroke="#2b1745" stroke-width="2.5"/><polygon points="336.0,180.0 325.0,186.0 325.0,174.0" fill="#2b1745"/>
+<line x1="564" y1="180" x2="625.0" y2="180.0" stroke="#2b1745" stroke-width="2.5"/><polygon points="636.0,180.0 625.0,186.0 625.0,174.0" fill="#2b1745"/>
+<text x="300" y="168" font-size="12" fill="#2b1745" text-anchor="middle">gives data</text>
+<text x="600" y="150" font-size="12" fill="#2b1745" text-anchor="middle">written</text>
+<text x="600" y="166.2" font-size="12" fill="#2b1745" text-anchor="middle">contract</text>
+<rect x="290" y="310" width="320" height="80" rx="10" fill="#ece8f1" stroke="#64537c" stroke-width="2"/>
+<text x="450" y="343.75" font-size="15" fill="#2b1745" text-anchor="middle" font-weight="bold">The regulator: ODPC</text>
+<text x="450" y="366.25" font-size="12.5" fill="#2b1745" text-anchor="middle">Hears complaints, checks, can order and fine</text>
+<line x1="420" y1="306" x2="420.0" y2="257.0" stroke="#64537c" stroke-width="2.5"/><polygon points="420.0,246.0 426.0,257.0 414.0,257.0" fill="#64537c"/>
+<text x="165" y="275" font-size="12" fill="#64537c" text-anchor="middle">can ask, object, complain</text>
+<line x1="200" y1="285" x2="276.5" y2="329.5" stroke="#64537c" stroke-width="2.5"/><polygon points="286.0,335.0 273.5,334.7 279.5,324.3" fill="#64537c"/>
+</svg>

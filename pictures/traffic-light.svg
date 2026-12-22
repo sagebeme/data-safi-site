@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-labelledby="t d" font-family="Verdana, Arial, sans-serif">
+<title id="t">Before you paste: red, amber, green</title><desc id="d">Red: never paste. Amber: stop, take the person out and use an approved tool. Green: go ahead.</desc>
+<rect width="900" height="500" fill="#f8f5fc"/>
+<text x="450" y="38" font-size="22" fill="#2b1745" text-anchor="middle" font-weight="bold">Before you paste: red, amber, green</text>
+<rect x="40" y="70" width="130" height="390" rx="24" fill="#2b1745" stroke="#2b1745" stroke-width="2"/>
+<circle cx="105" cy="140" r="48" fill="#b3372b"/>
+<circle cx="105" cy="265" r="48" fill="#e8a100"/>
+<circle cx="105" cy="390" r="48" fill="#1f7a4d"/>
+<rect x="195" y="82" width="665" height="110" rx="10" fill="#f8dcd7" stroke="#b3372b" stroke-width="2"/>
+<text x="215" y="116" font-size="18" fill="#b3372b" text-anchor="start" font-weight="bold">RED: do not paste</text>
+<text x="215" y="144" font-size="13.5" fill="#2b1745" text-anchor="start">Names with health, money or family details · ID and phone numbers</text>
+<text x="215" y="165.6" font-size="13.5" fill="#2b1745" text-anchor="start">M-Pesa and bank statements · passwords · case files · CVs · anything about a child</text>
+<rect x="195" y="207" width="665" height="110" rx="10" fill="#fdeccb" stroke="#c77700" stroke-width="2"/>
+<text x="215" y="241" font-size="18" fill="#c77700" text-anchor="start" font-weight="bold">AMBER: stop and clean it first</text>
+<text x="215" y="269" font-size="13.5" fill="#2b1745" text-anchor="start">A complaint, a letter, a report, a spreadsheet about real people</text>
+<text x="215" y="290.6" font-size="13.5" fill="#2b1745" text-anchor="start">Take the person out, use the approved tool, then read it again before sending</text>
+<rect x="195" y="332" width="665" height="110" rx="10" fill="#e0f0e6" stroke="#1f7a4d" stroke-width="2"/>
+<text x="215" y="366" font-size="18" fill="#1f7a4d" text-anchor="start" font-weight="bold">GREEN: go ahead</text>
+<text x="215" y="394" font-size="13.5" fill="#2b1745" text-anchor="start">Things with no person in them: a blank letter, a poster, a menu,</text>
+<text x="215" y="415.6" font-size="13.5" fill="#2b1745" text-anchor="start">a price list, a public law, a formula, general questions</text>
+<text x="527" y="482" font-size="13.5" fill="#2b1745" text-anchor="middle" font-weight="bold">Test: would I be happy to read this aloud with that person sitting next to me?</text>
+</svg>
